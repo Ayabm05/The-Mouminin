@@ -1,0 +1,195 @@
+
+:root{
+  --bg:#071711;
+  --card:#0d2219;
+  --accent:#d4af37;
+  --muted:#9fb2a6;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, Arial, sans-serif;
+  background: linear-gradient(180deg, #05130f 0%, #0b1f18 100%);
+  color:#e8efe9;
+}
+
+.hero{
+  min-height:320px;
+  padding:56px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background: radial-gradient( circle at 10% 20%, rgba(212,175,55,0.06), transparent 15% ), linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.3));
+}
+.hero .bismillah{color:var(--muted);margin-bottom:8px}
+.hero h1{font-size:35px;margin:6px}
+.hero .arabic-title{font-size:25px;color:var(--muted);margin-bottom:8px}
+.hero .subtitle{color:var(--muted);max-width:820px}
+
+
+.islam-card{
+  background: linear-gradient(145deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.03);
+  min-height:140px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.islam-card h3{margin:0 0 6px 0;color:var(--accent)}
+.islam-card p{margin:0;color:var(--muted)}
+.card-link{color:inherit;text-decoration:none}
+.card-link:hover .islam-card{transform:translateY(-6px);transition:all .25s ease}
+
+.navbar-brand{font-weight:600}
+.navbar-dark .navbar-nav .nav-link{color:rgba(255,255,255,0.85)}
+.navbar-dark .navbar-nav .nav-link.active{color:var(--accent);font-weight:600}
+
+/* Section headers */
+.bg-gradient-green{
+  background: linear-gradient(90deg, rgba(13,34,25,0.9), rgba(6,23,17,0.9));
+}
+
+/* Cards used in subpages */
+.card{border-radius:12px}
+.card .text-warning{color:var(--accent) !important}
+
+/* Asmaa grid */
+.asmaa-card{
+  background:var(--card);
+  border-radius:12px;
+  padding:22px;
+  text-align:center;
+  border:1px solid var(--glass);
+}
+.asmaa-card .arabic{font-family: 'Scheherazade', 'Amiri', serif; font-size:1.8rem; color:var(--accent); margin-bottom:8px}
+.asmaa-card .translit{font-weight:600}
+.asmaa-card .meaning{color:var(--muted);font-size:0.95rem}
+
+/* Responsive tweaks */
+@media (max-width:768px){
+  .hero{padding:40px 12px}
+  .hero h1{font-size:1.9rem}
+  .asmaa-card .arabic{font-size:1.3rem}
+}
+
+
+.footer{
+  padding:24px 16px;
+  text-align:center;
+  color:var(--muted);
+}
+ 
+/* Utility */
+.text-muted-2{color:var(--muted)}
+
+/* Small accessibility focus ring on links */
+a:focus{outline:3px solid rgba(212,175,55,0.15);outline-offset:2px}
+
+
+
+/*****inscription **/
+.navbar {
+    width: 100%;
+    padding: 15px 25px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #eac86f;
+}
+
+.btn-inscribe {
+    padding: 10px 20px;
+    background: #eac86f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #000;
+    transition: 0.3s;
+}
+
+.btn-inscribe:hover {
+    background: #c9a757;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+}
+
+.modal-content {
+    background: #111b12;
+    border: 1px solid #2c3e2b;
+    width: 400px;
+    margin: 12% auto;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    animation: fadeIn 0.4s ease;
+}
+
+
+
+.close {
+    float: right;
+    font-size: 26px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close:hover {
+    color: white;
+}
+
+/* forum */
+.modal-content input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #415a40;
+    background: #0f170f;
+    color: white;
+    border-radius: 8px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #eac86f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #000;
+}
+
+.submit-btn:hover {
+    background: #c4a353;
+}
+
+strong{
+  color: #fff494;
+}
